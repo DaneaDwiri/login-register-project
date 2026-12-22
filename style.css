@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #0b54a8 0%, #062b5c 55%, #031530 100%);
+  color: #ffffff;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 380px;
+  max-width: 100%;
+  padding: 36px 30px;
+  border-radius: 16px;
+  background: rgba(7, 38, 82, 0.78);
+  border: 1px solid rgba(90, 190, 255, 0.4);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55), 0 0 25px rgba(0, 160, 255, 0.2);
+  text-align: center;
+}
+
+.brand {
+  color: #49cfff;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #d9ecff;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(110, 190, 255, 0.45);
+  background: rgba(4, 24, 54, 0.85);
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #c4dbf5;
+}
+
+input:focus {
+  border-color: #49cfff;
+  box-shadow: 0 0 8px rgba(73, 207, 255, 0.4);
+}
+
+.btn {
+  margin-top: 4px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #16a7ff, #22c8ff);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  filter: brightness(1.1);
+}
+
+.switch-text {
+  margin-top: 16px;
+  font-size: 13px;
+  color: #e2f0ff;
+}
+
+.switch-text a {
+  color: #49cfff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+.message {
+  margin-top: 14px;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.message.error {
+  color: #ff8080;
+}
+
+.message.success {
+  color: #6effa5;
+}
+
+#welcome-message {
+  font-size: 16px;
+  margin-bottom: 18px;
+  color: #d9ecff;
+}
+
+.hidden {
+  display: none;
+}
